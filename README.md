@@ -14,8 +14,8 @@
 - **Dynamic Financial Engine & Scheme Routing**:
   - Automatically computes borrower equity (10% contribution), total project size ($100\%$), and subsidized loan eligibility ($90\%$).
   - **Deterministic Scheme Routing**:
-    - **Micro Finance Scheme** ($\le ₹1,40,000$): Simplified KYC, 6.5% interest rate, 36-month tenure, 3-month grace period.
-    - **Term Loan Scheme** ($> ₹1,40,000$): 8.0% interest rate, 84-month tenure, 6-month grace period.
+    - **Micro Finance Scheme** ($\le ₹1,40,000$): Simplified KYC, 6.5% interest rate, 36-month tenure, 3-month grace period
+    - **Term Loan Scheme** ($> ₹1,40,000$): 8.0% interest rate, 84-month tenure, 6-month grace period
   - Standard reducing-balance amortizing EMI calculator and CapEx/OpEx allocation split (70% Capital Expenditure vs 30% Working Capital).
 
 - **Hyper-Local RAG Feasibility & Advisory Engine**:
